@@ -1,28 +1,33 @@
-# 👋 Hi, I'm Naomi Ibukun Inyang!
 
-🚀 Data-driven professional with expertise in **Data Science**, **Machine Learning**, **Agentic AI**, and **Backend Development**. Passionate about leveraging AI-powered solutions to solve real-world challenges.
+# Hi, I'm Naomi Ibukun Inyang 👋
 
----
+**Software Engineer | Backend Development | AI Agents & Intelligent Systems**
 
-## 💡 Skills & Expertise
+I'm a Software Engineer with a strong backend foundation and an interest in building practical AI-powered applications. I work across backend systems, API development, AI agents, and LLM integrations, with a focus on turning complex ideas into reliable, useful products.
 
-### 🧠 Machine Learning & AI
-- Retrieval-Augmented Generation (**RAG**), Conversational AI
-- **LangChain**, LangGraph, Prompt Engineering, Function Calling in LLMs
-- Predictive Modelling, Deep Learning, Time-Series Forecasting
+## Skills & Technologies
 
-### 💻 Software Development
-- **Python**, **JavaScript**, **Java**
-- Backend Development: **Flask**, **Spring Boot**, **Express.js**, **FastAPI**
-- RESTful API Design
+### Backend Development
+- **Languages:** Python, JavaScript, Java
+- **Frameworks:** Express.js, NestJS, FastAPI, Flask, Spring Boot
+- **APIs:** REST API Design, Authentication, Third-party Integrations
+- **Databases:** PostgreSQL, MongoDB, SQL
 
-### 🛠️ Data Science & Analytics
-- Data Analysis & Visualization: **Pandas, NumPy, Matplotlib, Seaborn**
-- Feature Engineering & Model Evaluation
-- SQL, PostgreSQL, MongoDB, Pinecone
+### AI & Agentic Systems
+- AI Agents and Agentic Workflows
+- Retrieval-Augmented Generation (RAG)
+- Conversational AI and LLM Integration
+- LangChain, LangGraph
+- Prompt Engineering and Function Calling
 
-## 📫 Connect With Me
-- 📧 Email: ibukuninyang@gmail.com  
-- 🔗 [LinkedIn](http://www.linkedin.com/in/naomi-ibukun-inyang) 
+### Data & Machine Learning
+- Pandas, NumPy, Scikit-learn
+- Predictive Modelling and Time-Series Forecasting
+- Data Analysis and Feature Engineering
 
-Let's collaborate and build something amazing! 🚀
+## Let's Connect
+
+- **Email:** [ibukuninyang@gmail.com](mailto:ibukuninyang@gmail.com)
+- **LinkedIn:** [Naomi Ibukun Inyang](https://www.linkedin.com/in/naomi-ibukun-inyang)
+
+Always interested in building meaningful products, exploring new technologies, and collaborating on impactful projects.
